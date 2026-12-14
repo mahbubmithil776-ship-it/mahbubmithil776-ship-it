@@ -20,8 +20,11 @@
 ### 🚀 Featured Projects
 - **[WiFi / ISP Management System](https://github.com/mahbubmithil776-ship-it/wifi-managment-system):** Full-stack system to manage internet packages, billing, and customer support.
 - **[Event Management System](https://github.com/mahbubmithil776-ship-it/Event-managment-system):** Web application for event creation, authentication, and management.
+- **[Advanced Web Tech Project](https://github.com/mahbubmithil776-ship-it/Adv_Web_tech):** Full-stack / web engineering project with core application workflows.
+- **[BreatheEase](https://github.com/mahbubmithil776-ship-it/BreatheEase):** Application project focused on practical problem-solving and clean UI.
 
----
+📌 *Explore more projects, experiments, and academic/research works in my [Repositories](https://github.com/mahbubmithil776-ship-it?tab=repositories).*
+
 
 ### 📊 GitHub Stats
 <p align="left">
