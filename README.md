@@ -1,24 +1,37 @@
 # Hi there, I'm Mahbub Hasan Mithil 👋
 
-🎓 **B.Sc. in Computer Science & Engineering (CSE)** | 📍 **Dhaka, Bangladesh**  
+🎓 **B.Sc. in Computer Science & Engineering (CSE) @ AIUB** | 📍 **Dhaka, Bangladesh**  
 💻 **Full-Stack Web Developer** building practical web applications with **Next.js, React, TypeScript, NestJS, and PostgreSQL/MySQL**  
 🌐 **ISP & Network Operations** experience with **MikroTik, OLT, PPPoE, VLAN, and TCP/IP**
 
 ---
 
-### 🛠️ Tech Stack
-- **Frontend:** Next.js, React, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS
-- **Backend & Database:** NestJS, Node.js, PHP, PostgreSQL, MySQL, SQL Server
-- **Tools & Networking:** Git & GitHub, VS Code, Postman, MikroTik RouterOS, OLT, Cisco Packet Tracer
+### 🛠️ Tech Stack & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,html,css,tailwind" alt="Frontend" />
+</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nestjs,nodejs,php,postgres,mysql,git,github,vscode,postman" alt="Backend & Tools" />
+</p>
 
 ---
 
 ### 🚀 Featured Projects
-- **WiFi / ISP Management System:** Full-stack system to manage internet packages, billing, and customer support.
-- **Event Management System:** Web application for event creation, authentication, and management.
+- **[WiFi / ISP Management System](https://github.com/mahbubmithil776-ship-it/wifi-managment-system):** Full-stack system to manage internet packages, billing, and customer support.
+- **[Event Management System](https://github.com/mahbubmithil776-ship-it/Event-managment-system):** Web application for event creation, authentication, and management.
+
+---
+
+### 📊 GitHub Stats
+<p align="left">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mahbubmithil776-ship-it&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahbubmithil776-ship-it&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
 ### 📫 Connect With Me
-- **Portfolio:** https://protfoliowebsite-mu.vercel.app/
-- **GitHub:** https://github.com/mahbubmithil776-ship-it
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://protfoliowebsite-mu.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahbub-hasan-mithil-723798337)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahbubmithil776@gmail.com)
